@@ -90,11 +90,11 @@ Vadovui labai svarbu žinoti savo komandos compa-ratio, tačiau pokalbyje su kie
 (Žemiau numatyto 80%)
 <b>Compa-ratio skaičiavimas:</b>
 (Dabartinis atlyginimas / Intervalo vidurio taškas) x 100
-Koreguoju atlyginimą pagal rinką.
+Koreguok atlyginimą pagal rinką.
 Nieko nedaryti, nes atlyginimo pakanka.
 Apsvarstyti atlyginimo didinimą, priartinant jį prie intervalo vidurio taško ar bent jau minimumo.
 Jei Julijos atlyginimas yra mažesnis nei 74% vidurio taško, o jos rezultatai viršija lūkesčius, ką turėtų daryti Carla?
-Prieš dvejus metus Julijos pareigas ėjęs ir jau išėjęs darbuotojas uždirbo tiek pat, todėl Carla mano, kad Julijai priedo nereikia.
+Prieš dvejus metus Julijos pareigas ėjęs ir jau išėjęs darbuotojas uždirbo tiek pat, todėl Carla mano, kad Julijai nereikia didinti atlyginimą.
 Palaukti, kol Julijai bus indeksuotas atlyginimas pagal infliaciją, kaip privaloma jos šalyje.
 Jei Julijos rezultatai viršija lūkesčius, o jos atlyginimas gerokai žemesnis už vidurio tašką, tikslinga pakoreguoti atlyginimą pagal rinką ir taip pripažinti jos indėlį į komandą.
 Teisingas atsakymas – apsvarstyti padidinimą. Ignoruojant puikius Julijos rezultatus ar nekoreguojant jos atlyginimo, ji prarastų motyvaciją, o tai galėtų būti vertinama kaip neteisybė. Be to, sprendimas pagal pasenusius duomenis ar laukimas infliacinio koregavimo konkurencingo atlygio neužtikrina.
