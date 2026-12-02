@@ -4,7 +4,7 @@ Lai tiktu uz priekšu un šķērsotu finišu, mums precīzi un saskaņā ar Rewa
 Reward principi
 Reward pamatjēdzieni
 Algu pārskatīšanas process
-Atlīdzības saskaņošana ar tirgu, lai piesaistītu un noturētu galvenos talantus.
+Atlīdzības saskaņošana ar tirgu, lai piesaistītu un noturētu talantus.
 Aizspriedumu novēršana un uz datiem balstītu lēmumu pieņemšana.
 Katra lēmuma pārredzama skaidrošana, lai saglabātu augstu komandas uzticību.
 Skaidri mērķi un katra darbinieka ieguldījuma godīga atalgošana.
@@ -85,7 +85,7 @@ Aplūkosim piemērus, kuros pielietosim šajā procesā apgūto.
 <b>1. daļa: Gatavošanās algu pārskatīšanai</b>
 Pārskati katra darbinieka compa-ratio un pārliecinies, ka snieguma gaidas ir skaidras.
 Iepriekš nosaki un paziņo gaidas katram darbiniekam: mērķus, rādītājus un attīstības jomas.
-Kā vadītājam ir svarīgi zināt komandas compa-ratio, taču, runājot ar katru atsevišķi, precīzs rādītājs nav jāatklāj.
+Vadītājam ir svarīgi zināt komandas compa-ratio, taču, runājot ar katru atsevišķi, precīzs rādītājs nav jāatklāj.
 <b>Jūlijas compa-ratio</b>
 (Zem sagaidāmajiem 80%)
 <b>Compa-ratio aprēķināšana:</b>
@@ -125,7 +125,7 @@ Jo citādi Personāla komanda neapstrādās Jūlijas jaunās algas izmaksu.
 Algu lēmumu skaidra un pārredzama skaidrošana stiprina uzticību, motivē darbinieku un palīdz saprast, kā viņa sniegums tiek vērtēts organizācijā.
 Pareizā atbilde ir: lai Jūlija izprastu kritērijus un justos novērtēta. Skaidrojums nav tikai formalitāte vai administratīva prasība; tā galvenais mērķis ir stiprināt uzticību un apņemšanos.
 <b>3.1 daļa: Pārredzama, skaidra un precīza komunikācija</b>
-Kā vadītājam ir svarīgi zināt komandas compa-ratio, taču, runājot ar katru atsevišķi, precīzs rādītājs nav jāatklāj.
+Vadītājam ir svarīgi zināt komandas compa-ratio, taču, runājot ar katru atsevišķi, precīzs rādītājs nav jāatklāj.
 Huans:\n• Viņa snieguma novērtējuma rezultāts bija „atbilst gaidām“, bet ne „pārsniedz gaidas“.\n• Viņa compa-ratio pārsniedz viņa amatam noteikto algu diapazonu (122%). Tāpēc matrica algas palielinājumu neiesaka.
 Huan, mēs augstu vērtējam tavu darbu un to, ka atbilsti komandas gaidām. Tomēr tava alga ir virs sava amata diapazona, tāpēc atalgojuma pārskatīšanas matrica šogad palielinājumu neparedz. Mēs vēlamies būt pārredzami, un šie lēmumi balstās uz tavu sniegumu un algas pozicionējumu.
 Lai gan šogad palielinājuma nebūs, kopā varam izplānot, kā tu vari turpināt attīstīties un izmantot jaunas iespējas uzņēmumā.
